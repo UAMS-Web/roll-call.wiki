@@ -1,5 +1,3 @@
-Written against v0.6.1.
-
 ## Hub (`.env`)
 
 | Setting | Default | Effect |

@@ -1,5 +1,3 @@
-Written against v0.6.1.
-
 *   [Signature rejected (401)](#signature-rejected-401)
 *   [No response from the hub](#no-response-from-the-hub)
 *   [Hub answers 503](#hub-answers-503)

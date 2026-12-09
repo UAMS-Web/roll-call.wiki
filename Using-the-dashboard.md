@@ -1,5 +1,3 @@
-Written against v0.6.1.
-
 Times are shown in US Central by default. Every sign-in, page view and button press is written to an audit table. The site picker narrows every section to one install or one subsite.
 
 | Section | What it answers |
